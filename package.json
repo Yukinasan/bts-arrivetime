@@ -1,0 +1,27 @@
+{
+  "name": "bts-arrivetime",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc --build",
+    "dev": "ts-node-dev ./src/index.ts",
+    "start": "tsc && node ./dist/index.js",
+    "test": "node ./dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "packageManager": "pnpm@10.18.2",
+  "devDependencies": {
+    "@types/axios": "latest",
+    "@types/node": "^24.9.1",
+    "ts-node-dev": "^2.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "crypto": "^1.0.1",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.3"
+  }
+}
